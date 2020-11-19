@@ -1,1 +1,1 @@
-![test](https://github.com/Serhii7374/Small-layout-for-test/blob/master/img/about-section.jpg)
+![test](https://github.com/Serhii7374/Small-layout-for-test/blob/master/img/design.png)
